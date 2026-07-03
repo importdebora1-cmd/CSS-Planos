@@ -1,0 +1,41 @@
+.tabela-precos{
+
+  display: grid;
+  grid-template-columns: repeat(2,minmax(250px, 400px));
+  gap: 30px;
+  justify-content: center;
+
+}
+
+.plano{
+
+  background-color: #d4d8ce;
+  border-radius: 10px;
+  text-align: center;
+
+}
+
+h2{
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 10px;
+}
+
+p{
+  font-weight: 300px;
+  color: #000;
+}
+
+ul{
+  padding: 0;
+  list-style: none;
+}
+
+button{
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 0px 0px 10px 10px;
+}
